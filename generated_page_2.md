@@ -1,1 +1,1 @@
-Generated content
+Generated content foo bar
